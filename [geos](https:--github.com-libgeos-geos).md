@@ -8,6 +8,6 @@
 
 ## 2. 删除割边
 
-```
+```cpp
 	graph->deleteCutEdges(cutEdges);
 ```
