@@ -1,4 +1,5 @@
 # Polygonizer::polygonize()
+> https://github.com/libgeos/geos
 
 ## 1. 删除度为1的边
 
